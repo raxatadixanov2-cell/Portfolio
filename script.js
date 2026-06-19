@@ -49,9 +49,9 @@ function initNavbar() {
 function initTypingEffect() {
     const typingText = document.getElementById('typing-text');
     const phrases = [
-        'Back-End', 
+        'Python Developer', 
+        'Backend Engineer',
         'Problem Solver',
-        'Code Explorer',
         'AI Explorer',
         'Innovator'
     ];
@@ -101,7 +101,7 @@ function initOrbitAnimations() {
 
     planets.forEach((planet, index) => {
         const startAngle = Math.random() * 360;
-        const radius = 120 + (index * 40);
+        const radius = 110 + (index * 25);
 
         const duration = 15 + Math.random() * 15;
         const direction = Math.random() > 0.5 ? 'normal' : 'reverse';
@@ -215,22 +215,6 @@ function initSectionAnimations() {
     });
 
     elements.forEach(element => elementObserver.observe(element));
-
-    (function() {
-  emailjs.init("sm08AnEPv9i2Vfjzu"); // ← ضع المفتاح العام من EmailJS
-})();
-
-document.getElementById("contact-form").addEventListener("submit", function(e) {
-  e.preventDefault();
-
-  emailjs.sendForm("service_jtnlzjh", "template_1g0ebr8", this)
-    .then(() => {
-      alert("Dn");
-    }, (error) => {
-      alert("Eror " + JSON.stringify(error));
-    });
-});
-
 }
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -241,8 +225,8 @@ document.addEventListener('DOMContentLoaded', function () {
         e.preventDefault();
 
         emailjs.sendForm(
-            "service_jtnlzjh",   // Service ID من EmailJS
-            "template_1g0ebr8",  // Template ID من EmailJS
+            "YOUR_SERVICE_ID",   // EmailJS Service ID
+            "YOUR_TEMPLATE_ID",  // EmailJS Template ID
             this
         ).then(
             () => {
